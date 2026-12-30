@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Goose Film • Addon Stremio cho người Việt">
+  <defs>
+    <pattern id="holes" width="39" height="44" patternUnits="userSpaceOnUse">
+      <rect width="19" height="12" rx="3" x="10" y="16" fill="#141518"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="360" rx="24"/></clipPath>
+    <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 7h7" stroke="#fba938" stroke-width="1.8"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="#191a1d"/>
+    <path d="M950 -20h275v400H710Z" fill="#ffbf42"/>
+    <path d="M890 -20h70L720 380h-70Z" fill="url(#lines)"/>
+    <g transform="translate(715 -52) rotate(-12 235 220)">
+      <rect width="518" height="500" fill="#101114"/>
+      <rect width="39" height="500" fill="#ffce62"/>
+      <rect x="479" width="39" height="500" fill="#ffce62"/>
+      <rect width="39" height="500" fill="url(#holes)"/>
+      <rect x="479" width="39" height="500" fill="url(#holes)"/>
+      <rect x="47" y="43" width="424" height="370" rx="10" fill="#191a1d"/>
+      <g transform="translate(90 60) scale(1.31)">  <rect width="256" height="256" rx="64" fill="#191a1d"/>
+  <path fill="#f8f6ef" d="M25 204c30-14 44-38 46-75l1-28c1-45 24-69 62-69 28 0 50 18 53 46l-6 30c-5 12-20 22-41 24-7 1-11 5-11 13 0 24 18 46 46 59H25Z"/>
+  <path fill="#ffbf42" d="M180 69c11 16 26 18 44 25 11 4 10 17-2 19l-52 2Z"/>
+  <path fill="#131519" d="M161 72c-12 6-20 6-35 1l-22-7-3 9 11 4c2 15 5 24 19 26 15 2 21-8 24-22l8-3 6 2c0 13 5 19 14 19 12-1 15-13 16-24l3-8-13 1c-11 0-20 1-28 2Z"/>
+  <path d="M126 81l12 7-12 7Z" fill="#ffcc57"/>
+  <path fill="#ffcc57" d="M23 216h158l17 12H23z"/>
+</g>
+      <path fill="#ffcc57" d="M100 112l7 22 23 8-23 7-7 23-7-23-22-7 22-8ZM394 297l5 15 15 5-15 5-5 15-5-15-15-5 15-5Z"/>
+    </g>
+    <g font-family="Arial,Helvetica,sans-serif">
+      <path fill="#ffcc57" d="M63 75l18 10-18 10Z"/>
+      <text x="96" y="92" font-size="20" letter-spacing="4" font-weight="bold" fill="#ffcc57">STREMIO ADDON</text>
+      <text x="54" y="213" font-weight="bold" font-size="110" letter-spacing="-6" fill="#faf9f6">Goose <tspan fill="#ffcc57">Film</tspan></text>
+      <text x="63" y="282" font-size="29" fill="#dcdbd8">Xem phim trên iPhone và Mac</text>
+    </g>
+  </g>
+</svg>

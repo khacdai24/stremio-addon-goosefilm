@@ -1,0 +1,36 @@
+[Unit]
+Description=Goose Film private Stremio addon
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=120
+StartLimitBurst=8
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/goosefilm
+Environment=NODE_ENV=production PORT=17001
+EnvironmentFile=/etc/goosefilm.env
+ExecStart=/usr/bin/node --max-old-space-size=320 /opt/goosefilm/index.js
+Restart=always
+RestartSec=4
+TimeoutStopSec=15
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictSUIDSGID=true
+CapabilityBoundingSet=
+MemoryMax=512M
+TasksMax=64
+StandardOutput=null
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
